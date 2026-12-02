@@ -1,5 +1,5 @@
 {
-  "UpdateTime": "2026-12-02T10:29:07+08:00",
+  "UpdateTime": "2026-12-02T10:59:07+08:00",
   "VDLives": [
     {
       "VDID": "VD-44-0080-110-001",
@@ -45,7 +45,7 @@
             {
               "LaneID": 0,
               "LaneType": 1,
-              "Speed": 0,
+              "Speed": 35,
               "Occupancy": 0,
               "Vehicles": [
                 {
@@ -55,8 +55,8 @@
                 },
                 {
                   "VehicleType": "S",
-                  "Volume": 0,
-                  "Speed": 0
+                  "Volume": 1,
+                  "Speed": 35
                 },
                 {
                   "VehicleType": "L",
@@ -69,13 +69,13 @@
                   "Speed": 0
                 }
               ],
-              "ErrorType": "diag0"
+              "ErrorType": "diag203"
             }
           ]
         }
       ],
       "Status": 0,
-      "DataCollectTime": "2026-12-02T10:27:00+08:00"
+      "DataCollectTime": "2026-12-02T10:56:00+08:00"
     },
     {
       "VDID": "VD-44-0080-151-001",
@@ -87,7 +87,7 @@
             {
               "LaneID": 0,
               "LaneType": 1,
-              "Speed": 0,
+              "Speed": 24,
               "Occupancy": 0,
               "Vehicles": [
                 {
@@ -97,8 +97,8 @@
                 },
                 {
                   "VehicleType": "S",
-                  "Volume": 0,
-                  "Speed": 0
+                  "Volume": 1,
+                  "Speed": 24
                 },
                 {
                   "VehicleType": "L",
@@ -111,7 +111,7 @@
                   "Speed": 0
                 }
               ],
-              "ErrorType": "diag0"
+              "ErrorType": "diag203"
             }
           ]
         },
@@ -151,7 +151,7 @@
         }
       ],
       "Status": 0,
-      "DataCollectTime": "2026-12-02T10:27:00+08:00"
+      "DataCollectTime": "2026-12-02T10:56:00+08:00"
     },
     {
       "VDID": "VD-44-0080-167-001",
@@ -227,7 +227,7 @@
         }
       ],
       "Status": 0,
-      "DataCollectTime": "2026-12-02T10:27:00+08:00"
+      "DataCollectTime": "2026-12-02T10:56:00+08:00"
     }
   ]
 }
