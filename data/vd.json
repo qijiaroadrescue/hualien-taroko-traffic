@@ -1,5 +1,5 @@
 {
-  "UpdateTime": "2026-12-05T15:59:10+08:00",
+  "UpdateTime": "2026-12-05T16:29:10+08:00",
   "VDLives": [
     {
       "VDID": "VD-44-0080-110-001",
@@ -45,8 +45,8 @@
             {
               "LaneID": 0,
               "LaneType": 1,
-              "Speed": 41,
-              "Occupancy": 2,
+              "Speed": 40,
+              "Occupancy": 1,
               "Vehicles": [
                 {
                   "VehicleType": "M",
@@ -55,13 +55,13 @@
                 },
                 {
                   "VehicleType": "S",
-                  "Volume": 0,
-                  "Speed": 0
+                  "Volume": 1,
+                  "Speed": 40
                 },
                 {
                   "VehicleType": "L",
-                  "Volume": 1,
-                  "Speed": 41
+                  "Volume": 0,
+                  "Speed": 0
                 },
                 {
                   "VehicleType": "T",
@@ -75,7 +75,7 @@
         }
       ],
       "Status": 0,
-      "DataCollectTime": "2026-12-05T15:57:00+08:00"
+      "DataCollectTime": "2026-12-05T16:27:00+08:00"
     },
     {
       "VDID": "VD-44-0080-151-001",
@@ -87,7 +87,7 @@
             {
               "LaneID": 0,
               "LaneType": 1,
-              "Speed": 27,
+              "Speed": 0,
               "Occupancy": 0,
               "Vehicles": [
                 {
@@ -97,8 +97,8 @@
                 },
                 {
                   "VehicleType": "S",
-                  "Volume": 1,
-                  "Speed": 27
+                  "Volume": 0,
+                  "Speed": 0
                 },
                 {
                   "VehicleType": "L",
@@ -111,7 +111,7 @@
                   "Speed": 0
                 }
               ],
-              "ErrorType": "diag203"
+              "ErrorType": "diag0"
             }
           ]
         },
@@ -121,7 +121,7 @@
             {
               "LaneID": 0,
               "LaneType": 1,
-              "Speed": 33,
+              "Speed": 38,
               "Occupancy": 1,
               "Vehicles": [
                 {
@@ -132,7 +132,7 @@
                 {
                   "VehicleType": "S",
                   "Volume": 1,
-                  "Speed": 33
+                  "Speed": 38
                 },
                 {
                   "VehicleType": "L",
@@ -151,7 +151,7 @@
         }
       ],
       "Status": 0,
-      "DataCollectTime": "2026-12-05T15:57:00+08:00"
+      "DataCollectTime": "2026-12-05T16:27:00+08:00"
     },
     {
       "VDID": "VD-44-0080-167-001",
@@ -227,7 +227,7 @@
         }
       ],
       "Status": 0,
-      "DataCollectTime": "2026-12-05T15:57:00+08:00"
+      "DataCollectTime": "2026-12-05T16:27:00+08:00"
     }
   ]
 }
