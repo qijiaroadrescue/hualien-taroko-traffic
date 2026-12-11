@@ -1,5 +1,5 @@
 {
-  "UpdateTime": "2026-12-11T15:59:15+08:00",
+  "UpdateTime": "2026-12-11T16:29:14+08:00",
   "VDLives": [
     {
       "VDID": "VD-44-0080-110-001",
@@ -75,7 +75,7 @@
         }
       ],
       "Status": 0,
-      "DataCollectTime": "2026-12-11T15:57:00+08:00"
+      "DataCollectTime": "2026-12-11T16:27:00+08:00"
     },
     {
       "VDID": "VD-44-0080-151-001",
@@ -120,8 +120,8 @@
             {
               "LaneID": 0,
               "LaneType": 1,
-              "Speed": 0,
-              "Occupancy": 0,
+              "Speed": 35,
+              "Occupancy": 1,
               "Vehicles": [
                 {
                   "VehicleType": "M",
@@ -130,8 +130,8 @@
                 },
                 {
                   "VehicleType": "S",
-                  "Volume": 0,
-                  "Speed": 0
+                  "Volume": 1,
+                  "Speed": 35
                 },
                 {
                   "VehicleType": "L",
@@ -149,7 +149,7 @@
         }
       ],
       "Status": 1,
-      "DataCollectTime": "2026-12-11T15:57:00+08:00"
+      "DataCollectTime": "2026-12-11T16:27:00+08:00"
     },
     {
       "VDID": "VD-44-0080-167-001",
@@ -225,7 +225,7 @@
         }
       ],
       "Status": 0,
-      "DataCollectTime": "2026-12-11T15:57:00+08:00"
+      "DataCollectTime": "2026-12-11T16:27:00+08:00"
     }
   ]
 }
